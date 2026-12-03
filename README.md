@@ -1,4 +1,4 @@
-# NxtdoorClipping — pipeline automatique de clips verticaux
+# ClippingNxtdoor — pipeline automatique de clips verticaux
 
 Vidéo longue YouTube/Twitch → clips 9:16 sous-titrés → publication programmée.
 
