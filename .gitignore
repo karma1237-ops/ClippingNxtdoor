@@ -1,0 +1,6 @@
+.venv/
+output/
+bin/
+models/
+.env
+__pycache__/
