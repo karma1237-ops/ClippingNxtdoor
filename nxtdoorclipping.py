@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """
-Clipper — pipeline automatique de clips verticaux (YouTube/Twitch -> Shorts/TikTok/Reels).
+NxtdoorClipping — pipeline automatique de clips verticaux (YouTube/Twitch -> Shorts/TikTok/Reels).
 
   1. Télécharge la vidéo            (yt-dlp)
   2. Transcrit avec horodatage/mot   (faster-whisper)
@@ -62,7 +62,7 @@ FFMPEG = ffmpeg_exe()
 
 
 def log(msg: str) -> None:
-    print(f"[clipper] {msg}", flush=True)
+    print(f"[NxtdoorClipping] {msg}", flush=True)
 
 
 def fmt_ts(t: float) -> str:
@@ -461,7 +461,7 @@ def postiz_publish(clips: list[dict], start_at: dt.datetime, every_h: float) -> 
 # --------------------------------------------------------------------------- main
 def main() -> None:
     load_env(ROOT / ".env")
-    ap = argparse.ArgumentParser(description="Pipeline automatique de clips verticaux")
+    ap = argparse.ArgumentParser(description="NxtdoorClipping — pipeline automatique de clips verticaux")
     ap.add_argument("source", nargs="?", help="URL YouTube/Twitch (ou chemin d'un fichier vidéo)")
     ap.add_argument("--clips", type=int, default=5, help="nombre de clips (défaut 5)")
     ap.add_argument("--min", type=float, default=20, help="durée min d'un clip en s (défaut 20)")
